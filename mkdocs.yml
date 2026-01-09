@@ -1,0 +1,96 @@
+site_name: System Design Workbook
+site_description: A university-style workbook for learning system design through Python
+site_author: System Design Workbook
+
+theme:
+  name: material
+  palette:
+    # Palette toggle for light mode
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Palette toggle for dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.annotation
+    - content.code.copy
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+plugins:
+  - search
+  - tags
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
+  - footnotes
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Modules:
+    - Module 1 - Data Modeling & Validation:
+      - Theory: modules/module1/theory.md
+      - Exercises: modules/module1/exercises.md
+    - Module 2 - API Design & Service Communication:
+      - Theory: modules/module2/theory.md
+      - Exercises: modules/module2/exercises.md
+    - Module 3 - Caching & Performance:
+      - Theory: modules/module3/theory.md
+      - Exercises: modules/module3/exercises.md
+    - Module 4 - Database Design & Persistence:
+      - Theory: modules/module4/theory.md
+      - Exercises: modules/module4/exercises.md
+    - Module 5 - Event-Driven Architecture:
+      - Theory: modules/module5/theory.md
+      - Exercises: modules/module5/exercises.md
+    - Module 6 - Real-Time Messaging (WhatsApp):
+      - Theory: modules/module6/theory.md
+      - Exercises: modules/module6/exercises.md
+  - Resources: resources.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com
+    - icon: fontawesome/brands/python
+      link: https://python.org
+
